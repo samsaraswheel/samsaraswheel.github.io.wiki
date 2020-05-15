@@ -2,21 +2,31 @@
 
 This will currently be a knowledge dump of interesting facts, findings, reviews and code snippets about random things across the technological stacks of...
 
-* DevOps
-* Languages
-* IT Operations
-* Methodologies
-* FrontEnd
+* Android
+* APIs
 * BackEnd
-* Web Frameworks
-* Mathematics
-* Databases
+* Coding Strategies
+* Competitions
 * Data Structures and algorithms
-* Math, analogies
+* Databases
 * Design ideas
+* DevOps
 * Emerging Technologies
-* Oddities
+* Frameworks - General
+* Frameworks - Web
+* FrontEnd
 * Games
+* IT Operations
+* Languages
+* Linux
+* Mathematics
+* Methodologies
+* Observational Analogies and Metaphors
+* Oddities
+* Problems
+* Projects
 * Rants ;)
+* Windows
+
 
 Will evolve and reorganise with the more things that come in here....
