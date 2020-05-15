@@ -1,8 +1,8 @@
 # Welcome to the samsaraswheel.github.io wiki!
 
-This will currently be a knowledge dump of interesting facts, findings and code snippets about random things across the technological stacks of
-DevOps
+This will currently be a knowledge dump of interesting facts, findings, reviews and code snippets about random things across the technological stacks of...
 
+* DevOps
 * Languages
 * IT Operations
 * Methodologies
@@ -19,4 +19,4 @@ DevOps
 * Games
 * Rants ;)
 
-Will evolve and organise with the more things that come in here....
+Will evolve and reorganise with the more things that come in here....
