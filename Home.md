@@ -2,6 +2,7 @@
 
 This will currently be a hoarded knowledge dump of interesting facts, findings, reviews and code snippets about random things across the technological stacks of...
 
+* Artificial Intelligence, Machine Learning, Deep Learning
 * Android
 * APIs
 * BackEnd
@@ -25,6 +26,7 @@ This will currently be a hoarded knowledge dump of interesting facts, findings, 
 * Oddities
 * Problems
 * Projects
+* Quantum Computing
 * [Rants](https://github.com/samsaraswheel/samsaraswheel.github.io/wiki/Rants) ;)
 * Windows
 
