@@ -27,8 +27,9 @@ This will currently be a hoarded knowledge dump of interesting facts, findings, 
 * Problems
 * Projects
 * Quantum Computing
-* [Rants](https://github.com/samsaraswheel/samsaraswheel.github.io/wiki/Rants) ;)
 * Windows
+* #$!@%$&@#%$[Rants](https://github.com/samsaraswheel/samsaraswheel.github.io/wiki/Rants) ;)
+
 
 
 Will evolve and reorganise with the more things that come in here....
