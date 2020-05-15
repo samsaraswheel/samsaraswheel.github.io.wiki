@@ -25,7 +25,7 @@ This will currently be a hoarded knowledge dump of interesting facts, findings, 
 * Oddities
 * Problems
 * Projects
-* Rants ;)
+* [Rants](https://github.com/samsaraswheel/samsaraswheel.github.io/wiki/Rants) ;)
 * Windows
 
 
