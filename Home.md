@@ -1,6 +1,6 @@
 # Welcome to the samsaraswheel.github.io wiki!
 
-This will currently be a hoarded knowledge dump of interesting facts, findings, reviews and code snippets about random things across the technological stacks of...
+I guess this will be a hoarded knowledge dump of interesting facts, findings, reviews and code snippets about random things across the technological stacks of...
 
 
 | Layer          | Components|
