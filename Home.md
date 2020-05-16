@@ -26,7 +26,7 @@ Frameworks - Web
 Frameworks - General  
 FrontEnd Development  
   
-### Sepcialisations:  
+### Specialisations:  
 - Business Logic - methodologies, workflow, logic, processes, project management, finance  
 - Design - UX UI CX, high level design  
 - Artificial Intelligence - ML, DL, Data analysis  
