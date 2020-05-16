@@ -10,7 +10,7 @@ This will currently be a hoarded knowledge dump of interesting facts, findings, 
 | Virtualisation | test |
 | Hosting | test |
 
-
+tables refer https://help.github.com/en/github/writing-on-github/organizing-information-with-tables
 
 * Artificial Intelligence
 * Android
