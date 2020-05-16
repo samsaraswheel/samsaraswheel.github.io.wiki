@@ -1,14 +1,29 @@
 # Welcome to the samsaraswheel.github.io wiki!
 
-I guess this will be a hoarded knowledge dump of interesting facts, findings, reviews and code snippets about random things across the technological stacks of...
+Hoarded things across the Tech stacks...
 
+Hardware 
+OS
+Virtualisation
+Hosting
+Containers / PaaS
+Scaling
+Packaging
+Server Management
+Web Servers
+Databases
+Search
+Config Management
+Programming
+Frameworks
+FrontEnd Development
+Security
 
-| Layer          | Components|
-| -------------- | ---------- |
-| Hardware | test |
-| OS | test |
-| Virtualisation | test |
-| Hosting | test |
+Design FrontEnd
+Artificial Intelligence
+Data Visualisation
+Quantum Computing
+
 
 tables refer https://help.github.com/en/github/writing-on-github/organizing-information-with-tables
 
