@@ -4,6 +4,10 @@ This will currently be a hoarded knowledge dump of interesting facts, findings, 
 
 |Layer          |Components                        |
 |--------------------------------------------------|
+|Hardware       |                                  |
+|OS             |                                  |
+|Virtualisation |                                  |
+|Hosting        |                                  |
 |               |                                  |
 |               |                                  |
 |               |                                  |
@@ -12,14 +16,6 @@ This will currently be a hoarded knowledge dump of interesting facts, findings, 
 |               |                                  |
 |               |                                  |
 |               |                                  |
-|               |                                  |
-|               |                                  |
-|               |                                  |
-|               |                                  |
-
-
-
-
 
 
 * Artificial Intelligence
