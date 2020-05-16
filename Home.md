@@ -2,17 +2,19 @@
 
 Hoarded things across the Tech stacks...
 
-Hardware 
-Network 
+### Layers:
+
+Hardware  
+Network  
 OS  
 Hosting
 Virtualisation    
 Containers / PaaS  
 Scaling  
-Packaging  
+Portable Apps and Packaging  
 Server Management  
 Web Servers  
-Databases
+Databases  
 APIs  
 Search  
 Config Management 
@@ -23,23 +25,24 @@ Testing
 Frameworks  
 FrontEnd Development  
   
-Specialties:
-Business Competencies - methodologies, workflow, logic, processes, project management, finance
-Design - UX UI CX, high level design
-Artificial Intelligence - ML, DL, Data analysis
-Data Visualisation
-Quantum Computing
-Algorithms, Data Strurctures, Mathematics
+### Specialties:  
+Business Logic - methodologies, workflow, logic, processes, project management, finance  
+Design - UX UI CX, high level design  
+Artificial Intelligence - ML, DL, Data analysis 
+Data Visualisation  
+Quantum Computing  
+Algorithms, Data Structures, Mathematics  
+
 
 
 
 * Artificial Intelligence
 
-* APIs
-* BackEnd
-* Coding Strategies
-* Competitions
-* Data Structures and algorithms
+* APIs  
+* BackEnd  
+* Coding Strategies  
+* Competitions  
+* Data Structures and algorithms  
 * Databases
 * DevOps
 * Emerging Technologies
