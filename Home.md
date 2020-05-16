@@ -3,12 +3,12 @@
 This will currently be a hoarded knowledge dump of interesting facts, findings, reviews and code snippets about random things across the technological stacks of...
 
 
-| Layer          | Components                        |
-| -------------------------------------------------- |
-| Hardware       |             test                  |
-| OS             |         test                      |
-| Virtualisation |      test                         |
-| Hosting        |   test                            |
+| Layer          | Components|
+| -------------- | ---------- |
+| Hardware | test |
+| OS | test |
+| Virtualisation | test |
+| Hosting | test |
 
 
 
