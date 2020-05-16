@@ -7,11 +7,11 @@ Hoarded things across the Tech stacks...
 Hardware  
 Network  
 OS  
-Hosting
+Hosting / Cloud 
 Virtualisation    
 Containers / PaaS  
 Scaling  
-Portable Apps and Packaging  
+Portable Apps / Packaging  
 Server Management  
 Web Servers  
 Databases  
