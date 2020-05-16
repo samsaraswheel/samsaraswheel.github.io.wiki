@@ -5,18 +5,11 @@ This will currently be a hoarded knowledge dump of interesting facts, findings, 
 
 | Layer          | Components                        |
 | -------------------------------------------------- |
-| Hardware       |                                   |
-| OS             |                                   |
-| Virtualisation |                                   |
-| Hosting        |                                   |
-|                |                                   |
-|                |                                   |
-|                |                                   |
-|                |                                   |
-|                |                                   |
-|                |                                   |
-|                |                                   |
-|                |                                   |
+| Hardware       |             test                  |
+| OS             |         test                      |
+| Virtualisation |      test                         |
+| Hosting        |   test                            |
+
 
 
 * Artificial Intelligence
