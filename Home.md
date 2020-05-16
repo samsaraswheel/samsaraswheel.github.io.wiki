@@ -17,49 +17,35 @@ Web Servers
 Databases  
 APIs  
 Search  
-Config Management 
-Security 
-Programming
-VCS
+Config Management  
+Security  
+Programming  
+VCS  
 Testing  
-Frameworks  
+Frameworks - Web
+Frameworks - General  
 FrontEnd Development  
   
-### Specialties:  
-Business Logic - methodologies, workflow, logic, processes, project management, finance  
-Design - UX UI CX, high level design  
-Artificial Intelligence - ML, DL, Data analysis 
-Data Visualisation  
-Quantum Computing  
-Algorithms, Data Structures, Mathematics  
+### Sepcialisations:  
+- Business Logic - methodologies, workflow, logic, processes, project management, finance  
+- Design - UX UI CX, high level design  
+- Artificial Intelligence - ML, DL, Data analysis  
+- Data Visualisation  
+- Quantum Computing  
+- Algorithms, Data Structures, Mathematics  
+- DevOps  
+- IT Operations / ITIL
+- White hats / Grey Hats / Black Hats  
 
-
-
-
-* Artificial Intelligence
-
-* APIs  
-* BackEnd  
+### Conceptual  
 * Coding Strategies  
+* Methodologies, Learning Strategies, Design processes
 * Competitions  
-* Data Structures and algorithms  
-* Databases
-* DevOps
 * Emerging Technologies
-* Frameworks - General
-* Frameworks - Web
-* FrontEnd
 * Games
-* IT Operations
-* Languages
-* Linux
-* Mathematics
-* Methodologies
 * Observational Analogies and Metaphors
 * Wicked Problems
-* Windows
 * #$!@%$&@#%$[Oddities and Rants](https://github.com/samsaraswheel/samsaraswheel.github.io/wiki/Rants) ;)
-
 
 
 Will evolve and reorganise with the more things that come in here....
