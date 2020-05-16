@@ -40,6 +40,7 @@ FrontEnd Development
 ### Conceptual  
 * Coding Strategies  
 * Methodologies, Learning Strategies, Design processes
+* Optimisation
 * Competitions  
 * Emerging Technologies
 * Games
