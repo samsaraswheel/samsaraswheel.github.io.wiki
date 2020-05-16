@@ -3,39 +3,44 @@
 Hoarded things across the Tech stacks...
 
 Hardware 
-OS
-Virtualisation
+Network 
+OS  
 Hosting
-Containers / PaaS
-Scaling
-Packaging
-Server Management
-Web Servers
+Virtualisation    
+Containers / PaaS  
+Scaling  
+Packaging  
+Server Management  
+Web Servers  
 Databases
-Search
-Config Management
+APIs  
+Search  
+Config Management 
+Security 
 Programming
-Frameworks
-FrontEnd Development
-Security
-
-Design FrontEnd
-Artificial Intelligence
+VCS
+Testing  
+Frameworks  
+FrontEnd Development  
+  
+Specialties:
+Business Competencies - methodologies, workflow, logic, processes, project management, finance
+Design - UX UI CX, high level design
+Artificial Intelligence - ML, DL, Data analysis
 Data Visualisation
 Quantum Computing
+Algorithms, Data Strurctures, Mathematics
 
 
-tables refer https://help.github.com/en/github/writing-on-github/organizing-information-with-tables
 
 * Artificial Intelligence
-* Android
+
 * APIs
 * BackEnd
 * Coding Strategies
 * Competitions
 * Data Structures and algorithms
 * Databases
-* Design ideas
 * DevOps
 * Emerging Technologies
 * Frameworks - General
@@ -48,12 +53,9 @@ tables refer https://help.github.com/en/github/writing-on-github/organizing-info
 * Mathematics
 * Methodologies
 * Observational Analogies and Metaphors
-* Oddities
-* Problems
-* Projects
-* Quantum Computing
+* Wicked Problems
 * Windows
-* #$!@%$&@#%$[Rants](https://github.com/samsaraswheel/samsaraswheel.github.io/wiki/Rants) ;)
+* #$!@%$&@#%$[Oddities and Rants](https://github.com/samsaraswheel/samsaraswheel.github.io/wiki/Rants) ;)
 
 
 
