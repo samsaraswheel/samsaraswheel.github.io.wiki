@@ -1,7 +1,7 @@
 # Heading 1: Know your basic [markdown](https://help.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax): 
 
 ## heading 2: all headings come with their own underline
-thick horizontal line has just 3 --- under here alone
+thick horizontal line has just 3 x --- on a line by its own
 
 ---
 
@@ -11,7 +11,7 @@ thick horizontal line has just 3 --- under here alone
 
 ***Bold Italics***  
 
-~Tildas are striketrhoughs~
+~Tildas are strikethoughs~
 
 two end spaces for line break
 two end spaces for line break  
