@@ -1,6 +1,6 @@
 # Heading 1: Know your basic [markdown](https://help.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax): 
 
-## heading 2: all headings come with their own underline
+## heading 2: all headings 1-6 come with their own underline
 thick horizontal line has just 3 x --- on a line by its own
 
 ---
